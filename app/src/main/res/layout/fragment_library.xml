@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:attr/colorBackground">
+
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Library"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="18dp"/>
+
+    <!-- Search Bar -->
+    <EditText
+        android:id="@+id/etSearchBooks"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:hint="Search books..."
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="10dp"
+        android:padding="12dp"
+        android:singleLine="true"
+        android:inputType="text"
+        android:backgroundTint="?attr/colorPrimary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Category Filter -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/catAllBooks"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="All Books"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/catFiction"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Fiction"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/catNonFiction"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Non-Fiction"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/catScience"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Science"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/catTechnology"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Technology"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/catHistory"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="History"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                android:layout_marginEnd="8dp"/>
+
+
+
+            <TextView
+                android:id="@+id/catBiography"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Biography"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                />
+
+
+            <TextView
+                android:id="@+id/catBusiness"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Business"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                />
+
+
+            <TextView
+                android:id="@+id/catEducation"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Education"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                />
+
+
+            <TextView
+                android:id="@+id/catReligion"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Religion"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                />
+
+
+            <TextView
+                android:id="@+id/catSelfHelf"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Self-Helf"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                />
+
+
+            <TextView
+                android:id="@+id/catOthers"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Others"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="14sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:background="@drawable/category_bg"
+                />
+
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <!-- Book Count -->
+    <TextView
+        android:id="@+id/tvBookCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="All Books (0)"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Book List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvBooks"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"
+        android:scrollbars="vertical"/>
+
+
+</LinearLayout>

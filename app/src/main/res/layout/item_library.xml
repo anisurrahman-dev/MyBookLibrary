@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- Book Cover -->
+        <ImageView
+            android:id="@+id/ivBookCover"
+            android:layout_width="85dp"
+            android:layout_height="115dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:scaleType="centerCrop"
+            android:background="?android:attr/colorBackground"
+            android:contentDescription="Book Cover"/>
+
+        <!-- Book Information -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="14dp">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvBookTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The Alchemist"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="?android:attr/textColorPrimary"
+                android:maxLines="2"
+                android:ellipsize="end"/>
+
+            <!-- Author -->
+            <TextView
+                android:id="@+id/tvBookAuthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="By Paulo Coelho"
+                android:textSize="13sp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:layout_marginTop="5dp"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <!-- Category and Year -->
+            <TextView
+                android:id="@+id/tvBookCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fiction • 1988"
+                android:textSize="12sp"
+                android:textColor="?attr/colorPrimary"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Reading Status -->
+            <TextView
+                android:id="@+id/tvReadingStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Not Read"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="?android:attr/textColorPrimary"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:background="@drawable/category_bg"
+                android:layout_marginTop="9dp"/>
+
+        </LinearLayout>
+
+        <!-- Three Dot Menu -->
+        <ImageView
+            android:id="@+id/ivBookMenu"
+            android:layout_width="30dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_more"
+            app:tint="?android:attr/textColorSecondary"
+            android:padding="5dp"
+            android:contentDescription="Book Options"
+            android:clickable="true"
+            android:focusable="true"/>
+
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
