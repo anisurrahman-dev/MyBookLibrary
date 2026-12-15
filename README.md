@@ -34,3 +34,25 @@ Anisur Rahman
 ---
 
 Developed as an Android application project using Java and XML.
+
+## 📸 App Screenshots
+
+### ☀️ Light Mode
+
+| Home | Library |
+|---|---|
+| ![Home Light](home-light.jpeg) | ![Library Light](library-light.jpeg) |
+
+| Add Book | Profile |
+|---|---|
+| ![Add Book Light](add-book-light.jpeg) | ![Profile Light](profile-light.jpeg) |
+
+### 🌙 Dark Mode
+
+| Home | Library |
+|---|---|
+| ![Home Dark](home-dark.jpeg) | ![Library Dark](library-dark.jpeg) |
+
+| Add Book | Profile |
+|---|---|
+| ![Add Book Dark](add-book-dark.jpeg) | ![Profile Dark](profile-dark.jpeg) |
